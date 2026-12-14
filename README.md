@@ -60,7 +60,7 @@ leading batch dimension per point tensor.
 → returns `displacement [B*N, 3]`, `latent [B*N, 24]` (the latent is exposed
 for reuse, e.g. by a force head, and can be ignored otherwise).
 
-**`ForceHead.forward(input_points, batch, displacement, cond, point_feat, cond_feat)`**
+**`ForceHead.forward(input_points, batch, displacement, cond, cond_feat, point_feat)`**
 
 | name           | shape            | meaning                                   |
 |----------------|------------------|-------------------------------------------|
